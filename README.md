@@ -1,4 +1,6 @@
 # SHELLTER — Pawikan Conservation Awareness Website
+**Live Website:** https://trionovate-midterm.vercel.app/
+**GitHub Repository:** https://github.com/piopipo/IT23_A_TrioNovate_Midterm.git
 
 ## About the Project
 
@@ -45,34 +47,34 @@ The following screenshots present the main pages and visual design of the SHELLT
 
 Introduces the advocacy and highlights important conservation information.
 
-![SHELLTER Home Page](screenshots/home.png)
+![SHELLTER Home Page](screenshots/home.jpg)
 
 ### 2. About Page
 
 Presents the background, purpose, mission, vision, and values of SHELLTER.
 
-![SHELLTER About Page](screenshots/about.png)
+![SHELLTER About Page](screenshots/about.jpg)
 
 ### 3. Programs & Resources Page
 
 Provides educational pathways and conservation-related resources.
 
-![SHELLTER Programs and Resources Page](screenshots/programs.png)
+![SHELLTER Programs and Resources Page](screenshots/programs.jpg)
 
 ### 4. The Issue Page
 
 Explains the threats faced by sea turtles and presents information about the Romblon investigation.
 
-![SHELLTER The Issue Page](screenshots/issue.png)
+![SHELLTER The Issue Page](screenshots/issue.jpg)
 
 ### 5. Gallery Page
 
 Displays photographs related to marine life and sea turtle conservation.
 
-![SHELLTER Gallery Page](screenshots/gallery.png)
+![SHELLTER Gallery Page](screenshots/gallery.jpg)
 
 ### 6. Take Action Page
 
 Encourages responsible conservation practices and provides the contact form demonstration.
 
-![SHELLTER Take Action Page](screenshots/contact.png)
+![SHELLTER Take Action Page](screenshots/contact.jpg)
